@@ -19,4 +19,4 @@ You can find the directory here:
 - Head over to [BlockBench](https://blockbench.net/downloads/) and install the latest version. 
 - (_It may say its unsafe but rest assured it is, this is due to it not being signed you can see the message from the developer [here](https://blockbench.net/faq/)_)
 
-**Thats all for *Stage 1* you can now head over to [Stage 2](https://github.com/JaxkDev/Vehicles/wiki/Custom_Vehicles_2)**
+**Thats all for *Stage 1* you can now head over to [Stage 2](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_2)**
