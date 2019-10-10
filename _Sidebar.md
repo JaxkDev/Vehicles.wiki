@@ -4,4 +4,4 @@ Vehicle Creation Guide:
 
 [Stage 2 - BlockBench Setup](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_2)
 
-[Stage 3 - Using BlockBench](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_3)
+[Stage 3 - Modelling](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_3)
