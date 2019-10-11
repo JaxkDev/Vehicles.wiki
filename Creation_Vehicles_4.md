@@ -33,7 +33,10 @@ _All previous stage's_ [1](https://github.com/JaxkDev/Vehicles/wiki/Creation_Veh
 ![MineCartBase](https://cdn1.imggmi.com/uploads/2019/10/10/66367ccba1e7368dde9b9f4bb9282b8c-full.png)
 
 - Notice the N indicating North that is the forward direction of the vehicle.
+- And while having the base cube selected you can see its position on the UV map as shown below in the top left:
+
+![UVMapCubeBase](https://cdn1.imggmi.com/uploads/2019/10/11/2f2347fb81239e8f4da1cb5e7ee16b34-full.png)
 
 <hr />
 
-**Thats all for *Stage 3* you can now head over to [Stage 4](https://github.com/JaxkDev/V
+**Thats all for *Stage 4* you can now head over to [Stage 5](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_5)**
