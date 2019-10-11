@@ -36,4 +36,4 @@ _Both previous stage's_ [1](https://github.com/JaxkDev/Vehicles/wiki/Creation_Ve
 
 <hr />
 
-**Thats all for *Stage 3* you can now head over to [Stage 4](https://github.com/JaxkDev/Vehicles/wiki/Custom_Vehicles_4)**
+**Thats all for *Stage 3* you can now head over to [Stage 4](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_4)**
