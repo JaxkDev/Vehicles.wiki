@@ -12,10 +12,10 @@
 ![NewScreenImg](https://cdn1.imggmi.com/uploads/2019/10/9/8d1f73d7eac93285d9450c7531030075-full.png)
 
 **_Step 3_**
-- Complete the form using this template, you can obviously replace the name MyCar but beware the number at end of geometry is important.
+- Complete the form using this template, you can obviously replace the name MyCar but beware the number at end of the geometry field is important.
 - The texture size can only be 128x128 or 64x64:
 
-![NewScreenFilledImg](https://cdn1.imggmi.com/uploads/2019/10/9/e41306f5646a1e4f6d579b19ec625ebf-full.png)
+![NewScreenFilledImg](https://cdn1.imggmi.com/uploads/2019/10/11/f25e6ba40bb51befde1f1ed4d0c41344-full.png)
 
 - Click **confirm**.
 
