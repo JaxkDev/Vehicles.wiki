@@ -19,4 +19,4 @@
 
 - Click **confirm**.
 
-**Thats all for *Stage 2* you can now head over to [Stage 3](https://github.com/JaxkDev/Vehicles/wiki/Custom_Vehicles_3)**
+**Thats all for *Stage 2* you can now head over to [Stage 3](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_3)**
