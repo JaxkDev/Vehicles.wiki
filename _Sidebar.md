@@ -13,3 +13,5 @@ Vehicle Creation Guide:
 [Stage 6 - Texture](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_6)
 
 [Stage 7 - Manifest](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_7)
+
+[Stage 8 - Coding](https://github.com/JaxkDev/Vehicles/wiki/Creation_Vehicles_8)
