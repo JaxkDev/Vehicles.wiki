@@ -66,6 +66,8 @@
 <hr />
 
 **Thats all the stages completed, Congratulations !**
-_If you have any suggestions/issues regarding the wiki please open a issue [here]
+
 <hr />
+
+_If you have any suggestions/issues regarding the wiki please open a issue [here]
 (https://github.com/JaxkDev/VehiclesWiki/issues/new)_
