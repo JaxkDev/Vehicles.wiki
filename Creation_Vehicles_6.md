@@ -10,21 +10,21 @@ _All previous stage's_ [1](https://github.com/JaxkDev/Vehicles/wiki/Creation_Veh
 - But lets start by organising the cubes, at the moment they're all named `cube`.
 - Go through each cube and give them a reasonable name, below you can see my names:
 
-![CubeNames](https://cdn1.imggmi.com/uploads/2019/10/11/0d7c7a40822d78f08be6d959da3a2136-full.png)
+![CubeNames](https://github.com/JaxkDev/VehiclesWiki/raw/master/res/v0.0.2/blockbench_cube_names.PNG)
 
 - Now to arrange the cubes on the UV Map on the top left of your screen, at the moment you can only see the one object on the map press this button to display all of the overlays:
 
-![EmptyUVMap](https://cdn1.imggmi.com/uploads/2019/10/11/16f554dc57b3da180d7ef277cf0d0bad-full.png)
+![EmptyUVMap](https://github.com/JaxkDev/VehiclesWiki/raw/master/res/v0.0.2/blockbench_empty_UV.PNG)
 
 - And now they all show up on the same screen:
 
-![SquishedUVMap](https://cdn1.imggmi.com/uploads/2019/10/11/88533a39316b416b7846ca392e02ce88-full.png)
+![SquishedUVMap](https://github.com/JaxkDev/VehiclesWiki/raw/master/res/v0.0.2/blockbench_squished_UV.PNG)
 
 - As you can see they all start in the top left (pos: 0,0) and the bottom right corner being pos: 128,128.
 - To correctly texture most of the time they will need their own 'space' because we have a small vehicle we will spread them out.
 - So by pressing each cube you can move the box in the UV map, do this until every cube has its own space like this:
 
-![TidyUVMap](https://cdn1.imggmi.com/uploads/2019/10/11/564f8d5dfb693427280361e57e898ba2-full.png)
+![TidyUVMap](https://github.com/JaxkDev/VehiclesWiki/raw/master/res/v0.0.2/blockbench_tidy_UV.PNG)
 
 <hr />
 <br />
@@ -34,22 +34,22 @@ _All previous stage's_ [1](https://github.com/JaxkDev/Vehicles/wiki/Creation_Veh
 - Great now its clean and readable we can use the painting tools !
 - Select the `Paint` window in the top right:
 
-![PaintToolbar](https://cdn1.imggmi.com/uploads/2019/10/11/0edd587305e00691639f086a96fe1fa8-full.png)
+![PaintToolbar](https://github.com/JaxkDev/VehiclesWiki/raw/master/res/v0.0.2/blockbench_paint_toolbar.PNG)
 
 - Your now in a different type of mode so the toolbar where the resize and position buttons have been changed.
 - To make things easier we can remove all the cubes from our view so we can focus on one object to paint this can be done by pressing the eye next to the folder `head` and then clicking the eye next to the object you want like shown:
 
-![LeftPanelOnly](https://cdn1.imggmi.com/uploads/2019/10/11/475a646cc53d0f5f63d4b1d62a779207-full.png)
+![LeftPanelOnly](https://github.com/JaxkDev/VehiclesWiki/raw/master/res/v0.0.2/blockbench_left_panel_colour.PNG)
 
-- Now using the colour pallet on your top right screen select any colour i chose pure red (#ff0000) colour the panel however you like, mine looks like this:
+- Now using the colour pallet on your top right screen select any colour I've chose pure red (#ff0000) colour the panel however you like, mine looks like this:
 
-![ColouredLeftPanel](https://cdn1.imggmi.com/uploads/2019/10/11/4f06522eaf206bec6c13a81be85556ad-full.png)
+![ColouredLeftPanel](https://github.com/JaxkDev/VehiclesWiki/raw/master/res/v0.0.2/blockbench_left_panel_coloured.PNG)
 
 - Now i wont demo every single texture of every single cube, so go ahead and make your own design and come back when your ready !
 
 _PS Here's what mine looks like:_
 
-![FinishedTexture](https://cdn1.imggmi.com/uploads/2019/10/11/f163b2b6becc202c9b5dca96c6f95644-full.png)
+![FinishedTexture](https://github.com/JaxkDev/VehiclesWiki/raw/master/res/v0.0.2/blockbench_finished.PNG)
 
 <hr />
 
